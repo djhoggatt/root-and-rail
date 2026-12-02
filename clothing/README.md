@@ -14,6 +14,10 @@ Men wear broad-brimmed Western hats, long wool coats, vests, shirts, simple trou
 
 Leather boots have flat or low heels and minimal seams. Riders sit bareback without stirrups, so they have no need for riding heels. Hats can hang behind the back when out of use.
 
+![Men's frontier clothing](clothing-man.png)
+
 ## Women's Clothing
 
 Women's clothing draws on traditional western styles. Long dresses, skirts, blouses, and practical outerwear keep their traditional silhouettes and use the same engineered fabrics and interlocking closures.
+
+![Women's frontier clothing](clothing-woman.png)
